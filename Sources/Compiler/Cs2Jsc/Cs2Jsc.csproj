@@ -19,7 +19,7 @@
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="..\NScript.Lib\NScript.Lib.csproj" />
-    <ProjectReference Include="..\NScript.Csc.Lib\NScript.Csc.Lib.csproj" />
+    <ProjectReference Include="..\NScript.Csc.Lib\NScript.csc.lib.csproj" />
   </ItemGroup>
   <ItemGroup>
     <Content Include="PluginConfig.xml">

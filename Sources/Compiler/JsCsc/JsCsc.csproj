@@ -12,6 +12,6 @@
     <ProduceReferenceAssemblies>false</ProduceReferenceAssemblies>
   </PropertyGroup>
   <ItemGroup>
-    <ProjectReference Include="..\NScript.Csc.Lib\NScript.Csc.Lib.csproj" />
+    <ProjectReference Include="..\NScript.Csc.Lib\NScript.csc.lib.csproj" />
   </ItemGroup>
 </Project>

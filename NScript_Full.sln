@@ -29,7 +29,7 @@ Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "NScript.Converter", "Source
 EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "NScript.Converter.Plugins", "Sources\Compiler\NScript.Converter.Plugins\NScript.Converter.Plugins.csproj", "{1F04F790-76C3-45A4-980E-62A506633BF8}"
 EndProject
-Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "NScript.Csc.Lib", "Sources\Compiler\NScript.Csc.Lib\NScript.Csc.Lib.csproj", "{C0C8A362-FBDD-4B6C-BF21-DD1B641F3201}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "NScript.Csc.Lib", "Sources\Compiler\NScript.Csc.Lib\NScript.csc.lib.csproj", "{C0C8A362-FBDD-4B6C-BF21-DD1B641F3201}"
 EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "NScript.JSParser", "Sources\Compiler\NScript.JSParser\NScript.JSParser.csproj", "{0D04BD5C-B0EC-48C8-B3BF-4D330F9681ED}"
 EndProject
